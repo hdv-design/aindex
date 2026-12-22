@@ -1,9 +1,9 @@
 {
-  "generatedAt": "2026-12-21T10:29:08.897Z",
+  "generatedAt": "2026-12-22T10:07:32.059Z",
   "tools": [
     {
       "id": "claude",
-      "trending": 47.8,
+      "trending": 47.9,
       "growthMoM": 0,
       "rating": 9.4,
       "monthlyVisits": 142,
@@ -26,13 +26,13 @@
         "hnPoints": 23,
         "redditMentions": 0,
         "redditScore": 0,
-        "wikiViews30d": 29343,
-        "fetchedAt": "2026-12-21T10:29:08.897Z"
+        "wikiViews30d": 30255,
+        "fetchedAt": "2026-12-22T10:07:32.059Z"
       }
     },
     {
       "id": "chatgpt",
-      "trending": 56.8,
+      "trending": 56.9,
       "growthMoM": 0,
       "rating": 8.9,
       "monthlyVisits": 4200,
@@ -55,13 +55,13 @@
         "hnPoints": 12,
         "redditMentions": 0,
         "redditScore": 0,
-        "wikiViews30d": 1433438,
-        "fetchedAt": "2026-12-21T10:29:08.897Z"
+        "wikiViews30d": 1457573,
+        "fetchedAt": "2026-12-22T10:07:32.059Z"
       }
     },
     {
       "id": "gemini",
-      "trending": 53.7,
+      "trending": 53.4,
       "growthMoM": 0,
       "rating": 8.4,
       "monthlyVisits": 510,
@@ -84,8 +84,8 @@
         "hnPoints": 83,
         "redditMentions": 0,
         "redditScore": 0,
-        "wikiViews30d": 8902,
-        "fetchedAt": "2026-12-21T10:29:08.897Z"
+        "wikiViews30d": 9412,
+        "fetchedAt": "2026-12-22T10:07:32.059Z"
       }
     },
     {
@@ -109,17 +109,17 @@
         84
       ],
       "liveSignals": {
-        "hnMentions": 118,
+        "hnMentions": 116,
         "hnPoints": 10,
         "redditMentions": 0,
         "redditScore": 0,
-        "wikiViews30d": 75825,
-        "fetchedAt": "2026-12-21T10:29:08.897Z"
+        "wikiViews30d": 77966,
+        "fetchedAt": "2026-12-22T10:07:32.059Z"
       }
     },
     {
       "id": "manus",
-      "trending": 41.7,
+      "trending": 41.8,
       "growthMoM": 0,
       "rating": 8.1,
       "monthlyVisits": 31,
@@ -142,8 +142,8 @@
         "hnPoints": 3,
         "redditMentions": 0,
         "redditScore": 0,
-        "wikiViews30d": 16906,
-        "fetchedAt": "2026-12-21T10:29:08.897Z"
+        "wikiViews30d": 17895,
+        "fetchedAt": "2026-12-22T10:07:32.059Z"
       }
     },
     {
@@ -171,13 +171,13 @@
         "hnPoints": 25,
         "redditMentions": 0,
         "redditScore": 0,
-        "wikiViews30d": 9287,
-        "fetchedAt": "2026-12-21T10:29:08.897Z"
+        "wikiViews30d": 9631,
+        "fetchedAt": "2026-12-22T10:07:32.059Z"
       }
     },
     {
       "id": "claude-code",
-      "trending": 57.1,
+      "trending": 57.7,
       "growthMoM": 0,
       "rating": 9.1,
       "monthlyVisits": 6,
@@ -196,14 +196,14 @@
         95
       ],
       "liveSignals": {
-        "githubStars": 159957,
+        "githubStars": 160084,
         "githubVelocity": 0,
         "hnMentions": 200,
-        "hnPoints": 20,
+        "hnPoints": 30,
         "redditMentions": 0,
         "redditScore": 0,
-        "wikiViews30d": 5739,
-        "fetchedAt": "2026-12-21T10:29:08.897Z"
+        "wikiViews30d": 5912,
+        "fetchedAt": "2026-12-22T10:07:32.059Z"
       }
     },
     {
@@ -227,17 +227,17 @@
         71
       ],
       "liveSignals": {
-        "hnMentions": 196,
+        "hnMentions": 195,
         "hnPoints": 18,
         "redditMentions": 0,
         "redditScore": 0,
-        "wikiViews30d": 13591,
-        "fetchedAt": "2026-12-21T10:29:08.897Z"
+        "wikiViews30d": 14138,
+        "fetchedAt": "2026-12-22T10:07:32.059Z"
       }
     },
     {
       "id": "v0",
-      "trending": 45.6,
+      "trending": 45.4,
       "growthMoM": 0,
       "rating": 8.6,
       "monthlyVisits": 11,
@@ -260,12 +260,12 @@
         "hnPoints": 0,
         "redditMentions": 0,
         "redditScore": 0,
-        "fetchedAt": "2026-12-21T10:29:08.897Z"
+        "fetchedAt": "2026-12-22T10:07:32.059Z"
       }
     },
     {
       "id": "lovable",
-      "trending": 46.6,
+      "trending": 46.5,
       "growthMoM": 0,
       "rating": 8.4,
       "monthlyVisits": 9,
@@ -288,12 +288,12 @@
         "hnPoints": 14,
         "redditMentions": 0,
         "redditScore": 0,
-        "fetchedAt": "2026-12-21T10:29:08.897Z"
+        "fetchedAt": "2026-12-22T10:07:32.059Z"
       }
     },
     {
       "id": "bolt",
-      "trending": 43.8,
+      "trending": 43.6,
       "growthMoM": 0,
       "rating": 8.2,
       "monthlyVisits": 7.4,
@@ -318,12 +318,12 @@
         "hnPoints": 2,
         "redditMentions": 0,
         "redditScore": 0,
-        "fetchedAt": "2026-12-21T10:29:08.897Z"
+        "fetchedAt": "2026-12-22T10:07:32.059Z"
       }
     },
     {
       "id": "windsurf",
-      "trending": 54.7,
+      "trending": 54.8,
       "growthMoM": 0,
       "rating": 8.4,
       "monthlyVisits": 4.1,
@@ -342,16 +342,16 @@
         77
       ],
       "liveSignals": {
-        "hnMentions": 29,
-        "hnPoints": 182,
+        "hnMentions": 36,
+        "hnPoints": 150,
         "redditMentions": 0,
         "redditScore": 0,
-        "fetchedAt": "2026-12-21T10:29:08.897Z"
+        "fetchedAt": "2026-12-22T10:07:32.059Z"
       }
     },
     {
       "id": "replit",
-      "trending": 54.7,
+      "trending": 54.4,
       "growthMoM": 0,
       "rating": 8,
       "monthlyVisits": 32,
@@ -371,16 +371,16 @@
       ],
       "liveSignals": {
         "hnMentions": 200,
-        "hnPoints": 24,
+        "hnPoints": 23,
         "redditMentions": 0,
         "redditScore": 0,
-        "wikiViews30d": 17737,
-        "fetchedAt": "2026-12-21T10:29:08.897Z"
+        "wikiViews30d": 18391,
+        "fetchedAt": "2026-12-22T10:07:32.059Z"
       }
     },
     {
       "id": "figma-ai",
-      "trending": 46.9,
+      "trending": 47,
       "growthMoM": 0,
       "rating": 8,
       "monthlyVisits": 88,
@@ -399,11 +399,11 @@
         76
       ],
       "liveSignals": {
-        "hnMentions": 46,
+        "hnMentions": 45,
         "hnPoints": 9,
         "redditMentions": 0,
         "redditScore": 0,
-        "fetchedAt": "2026-12-21T10:29:08.897Z"
+        "fetchedAt": "2026-12-22T10:07:32.059Z"
       }
     },
     {
@@ -431,12 +431,12 @@
         "hnPoints": 9,
         "redditMentions": 0,
         "redditScore": 0,
-        "fetchedAt": "2026-12-21T10:29:08.897Z"
+        "fetchedAt": "2026-12-22T10:07:32.059Z"
       }
     },
     {
       "id": "uizard",
-      "trending": 48.6,
+      "trending": 48.4,
       "growthMoM": 0,
       "rating": 7.4,
       "monthlyVisits": 1.6,
@@ -455,16 +455,16 @@
         52
       ],
       "liveSignals": {
-        "hnMentions": 73,
-        "hnPoints": 18,
+        "hnMentions": 69,
+        "hnPoints": 19,
         "redditMentions": 0,
         "redditScore": 0,
-        "fetchedAt": "2026-12-21T10:29:08.897Z"
+        "fetchedAt": "2026-12-22T10:07:32.059Z"
       }
     },
     {
       "id": "galileo",
-      "trending": 45.3,
+      "trending": 45.4,
       "growthMoM": 0,
       "rating": 7.8,
       "monthlyVisits": 0.9,
@@ -487,12 +487,12 @@
         "hnPoints": 2,
         "redditMentions": 0,
         "redditScore": 0,
-        "fetchedAt": "2026-12-21T10:29:08.897Z"
+        "fetchedAt": "2026-12-22T10:07:32.059Z"
       }
     },
     {
       "id": "magicpath",
-      "trending": 52.5,
+      "trending": 52.6,
       "growthMoM": 0,
       "rating": 8.3,
       "monthlyVisits": 0.6,
@@ -515,7 +515,7 @@
         "hnPoints": 80,
         "redditMentions": 0,
         "redditScore": 0,
-        "fetchedAt": "2026-12-21T10:29:08.897Z"
+        "fetchedAt": "2026-12-22T10:07:32.059Z"
       }
     },
     {
@@ -543,8 +543,8 @@
         "hnPoints": 8,
         "redditMentions": 0,
         "redditScore": 0,
-        "wikiViews30d": 28330,
-        "fetchedAt": "2026-12-21T10:29:08.897Z"
+        "wikiViews30d": 29899,
+        "fetchedAt": "2026-12-22T10:07:32.059Z"
       }
     },
     {
@@ -568,19 +568,19 @@
         89
       ],
       "liveSignals": {
-        "githubStars": 26111,
+        "githubStars": 26112,
         "githubVelocity": 0,
         "hnMentions": 0,
         "hnPoints": 0,
         "redditMentions": 0,
         "redditScore": 0,
-        "wikiViews30d": 1456,
-        "fetchedAt": "2026-12-21T10:29:08.897Z"
+        "wikiViews30d": 1544,
+        "fetchedAt": "2026-12-22T10:07:32.059Z"
       }
     },
     {
       "id": "ideogram",
-      "trending": 46.4,
+      "trending": 46.5,
       "growthMoM": 0,
       "rating": 8.4,
       "monthlyVisits": 19,
@@ -603,7 +603,7 @@
         "hnPoints": 2,
         "redditMentions": 0,
         "redditScore": 0,
-        "fetchedAt": "2026-12-21T10:29:08.897Z"
+        "fetchedAt": "2026-12-22T10:07:32.059Z"
       }
     },
     {
@@ -627,16 +627,16 @@
         81
       ],
       "liveSignals": {
-        "hnMentions": 71,
-        "hnPoints": 28,
+        "hnMentions": 73,
+        "hnPoints": 27,
         "redditMentions": 0,
         "redditScore": 0,
-        "fetchedAt": "2026-12-21T10:29:08.897Z"
+        "fetchedAt": "2026-12-22T10:07:32.059Z"
       }
     },
     {
       "id": "recraft",
-      "trending": 46.6,
+      "trending": 46.5,
       "growthMoM": 0,
       "rating": 8.2,
       "monthlyVisits": 4.5,
@@ -655,16 +655,16 @@
         70
       ],
       "liveSignals": {
-        "hnMentions": 1,
-        "hnPoints": 4,
+        "hnMentions": 2,
+        "hnPoints": 3,
         "redditMentions": 0,
         "redditScore": 0,
-        "fetchedAt": "2026-12-21T10:29:08.897Z"
+        "fetchedAt": "2026-12-22T10:07:32.059Z"
       }
     },
     {
       "id": "runway",
-      "trending": 43.4,
+      "trending": 43.5,
       "growthMoM": 0,
       "rating": 8.9,
       "monthlyVisits": 16,
@@ -687,8 +687,8 @@
         "hnPoints": 1,
         "redditMentions": 0,
         "redditScore": 0,
-        "wikiViews30d": 12100,
-        "fetchedAt": "2026-12-21T10:29:08.897Z"
+        "wikiViews30d": 13056,
+        "fetchedAt": "2026-12-22T10:07:32.059Z"
       }
     },
     {
@@ -712,17 +712,17 @@
         80
       ],
       "liveSignals": {
-        "hnMentions": 27,
-        "hnPoints": 107,
+        "hnMentions": 29,
+        "hnPoints": 102,
         "redditMentions": 0,
         "redditScore": 0,
-        "wikiViews30d": 25819,
-        "fetchedAt": "2026-12-21T10:29:08.897Z"
+        "wikiViews30d": 27306,
+        "fetchedAt": "2026-12-22T10:07:32.059Z"
       }
     },
     {
       "id": "veo",
-      "trending": 53,
+      "trending": 51.8,
       "growthMoM": 0,
       "rating": 8.8,
       "monthlyVisits": 11,
@@ -742,11 +742,11 @@
       ],
       "liveSignals": {
         "hnMentions": 200,
-        "hnPoints": 38,
+        "hnPoints": 42,
         "redditMentions": 0,
         "redditScore": 0,
-        "wikiViews30d": 7460,
-        "fetchedAt": "2026-12-21T10:29:08.897Z"
+        "wikiViews30d": 7818,
+        "fetchedAt": "2026-12-22T10:07:32.059Z"
       }
     },
     {
@@ -774,12 +774,12 @@
         "hnPoints": 0,
         "redditMentions": 0,
         "redditScore": 0,
-        "fetchedAt": "2026-12-21T10:29:08.897Z"
+        "fetchedAt": "2026-12-22T10:07:32.059Z"
       }
     },
     {
       "id": "descript",
-      "trending": 54.6,
+      "trending": 55.7,
       "growthMoM": 0,
       "rating": 8.5,
       "monthlyVisits": 6.2,
@@ -799,15 +799,15 @@
       ],
       "liveSignals": {
         "hnMentions": 200,
-        "hnPoints": 25,
+        "hnPoints": 28,
         "redditMentions": 0,
         "redditScore": 0,
-        "fetchedAt": "2026-12-21T10:29:08.897Z"
+        "fetchedAt": "2026-12-22T10:07:32.059Z"
       }
     },
     {
       "id": "elevenlabs",
-      "trending": 52,
+      "trending": 51.8,
       "growthMoM": 0,
       "rating": 9.1,
       "monthlyVisits": 27,
@@ -826,17 +826,17 @@
         87
       ],
       "liveSignals": {
-        "hnMentions": 61,
+        "hnMentions": 60,
         "hnPoints": 25,
         "redditMentions": 0,
         "redditScore": 0,
-        "wikiViews30d": 51892,
-        "fetchedAt": "2026-12-21T10:29:08.897Z"
+        "wikiViews30d": 54202,
+        "fetchedAt": "2026-12-22T10:07:32.059Z"
       }
     },
     {
       "id": "suno",
-      "trending": 44.2,
+      "trending": 43.9,
       "growthMoM": 0,
       "rating": 8.6,
       "monthlyVisits": 18,
@@ -855,17 +855,17 @@
         83
       ],
       "liveSignals": {
-        "hnMentions": 63,
+        "hnMentions": 64,
         "hnPoints": 12,
         "redditMentions": 0,
         "redditScore": 0,
-        "wikiViews30d": 3658,
-        "fetchedAt": "2026-12-21T10:29:08.897Z"
+        "wikiViews30d": 3878,
+        "fetchedAt": "2026-12-22T10:07:32.059Z"
       }
     },
     {
       "id": "udio",
-      "trending": 53.7,
+      "trending": 54.3,
       "growthMoM": 0,
       "rating": 8.3,
       "monthlyVisits": 4.8,
@@ -885,15 +885,15 @@
       ],
       "liveSignals": {
         "hnMentions": 200,
-        "hnPoints": 11,
+        "hnPoints": 14,
         "redditMentions": 0,
         "redditScore": 0,
-        "fetchedAt": "2026-12-21T10:29:08.897Z"
+        "fetchedAt": "2026-12-22T10:07:32.059Z"
       }
     },
     {
       "id": "notion-ai",
-      "trending": 55.2,
+      "trending": 52.4,
       "growthMoM": 0,
       "rating": 8,
       "monthlyVisits": 142,
@@ -917,12 +917,12 @@
         "redditMentions": 0,
         "redditScore": 0,
         "wikiViews30d": 0,
-        "fetchedAt": "2026-12-21T10:29:08.897Z"
+        "fetchedAt": "2026-12-22T10:07:32.059Z"
       }
     },
     {
       "id": "grammarly",
-      "trending": 57.7,
+      "trending": 59.9,
       "growthMoM": 0,
       "rating": 7.9,
       "monthlyVisits": 84,
@@ -941,17 +941,17 @@
         58
       ],
       "liveSignals": {
-        "hnMentions": 75,
+        "hnMentions": 77,
         "hnPoints": 14,
         "redditMentions": 0,
         "redditScore": 0,
-        "wikiViews30d": 29190,
-        "fetchedAt": "2026-12-21T10:29:08.897Z"
+        "wikiViews30d": 31183,
+        "fetchedAt": "2026-12-22T10:07:32.059Z"
       }
     },
     {
       "id": "jasper",
-      "trending": 43.7,
+      "trending": 44.3,
       "growthMoM": 0,
       "rating": 7.2,
       "monthlyVisits": 3.1,
@@ -970,16 +970,16 @@
         41
       ],
       "liveSignals": {
-        "hnMentions": 1,
-        "hnPoints": 1,
+        "hnMentions": 2,
+        "hnPoints": 2,
         "redditMentions": 0,
         "redditScore": 0,
-        "fetchedAt": "2026-12-21T10:29:08.897Z"
+        "fetchedAt": "2026-12-22T10:07:32.059Z"
       }
     },
     {
       "id": "sudowrite",
-      "trending": 43.3,
+      "trending": 43.4,
       "growthMoM": 0,
       "rating": 8.4,
       "monthlyVisits": 0.7,
@@ -1002,7 +1002,7 @@
         "hnPoints": 0,
         "redditMentions": 0,
         "redditScore": 0,
-        "fetchedAt": "2026-12-21T10:29:08.897Z"
+        "fetchedAt": "2026-12-22T10:07:32.059Z"
       }
     },
     {
@@ -1030,7 +1030,7 @@
         "hnPoints": 5,
         "redditMentions": 0,
         "redditScore": 0,
-        "fetchedAt": "2026-12-21T10:29:08.897Z"
+        "fetchedAt": "2026-12-22T10:07:32.059Z"
       }
     },
     {
@@ -1058,7 +1058,7 @@
         "hnPoints": 0,
         "redditMentions": 0,
         "redditScore": 0,
-        "fetchedAt": "2026-12-21T10:29:08.897Z"
+        "fetchedAt": "2026-12-22T10:07:32.059Z"
       }
     },
     {
@@ -1083,10 +1083,10 @@
       ],
       "liveSignals": {
         "hnMentions": 7,
-        "hnPoints": 333,
+        "hnPoints": 339,
         "redditMentions": 0,
         "redditScore": 0,
-        "fetchedAt": "2026-12-21T10:29:08.897Z"
+        "fetchedAt": "2026-12-22T10:07:32.059Z"
       }
     },
     {
@@ -1114,7 +1114,7 @@
         "hnPoints": 2,
         "redditMentions": 0,
         "redditScore": 0,
-        "fetchedAt": "2026-12-21T10:29:08.897Z"
+        "fetchedAt": "2026-12-22T10:07:32.059Z"
       }
     },
     {
@@ -1142,7 +1142,7 @@
         "hnPoints": 0,
         "redditMentions": 0,
         "redditScore": 0,
-        "fetchedAt": "2026-12-21T10:29:08.897Z"
+        "fetchedAt": "2026-12-22T10:07:32.059Z"
       }
     },
     {
@@ -1170,12 +1170,12 @@
         "hnPoints": 4,
         "redditMentions": 0,
         "redditScore": 0,
-        "fetchedAt": "2026-12-21T10:29:08.897Z"
+        "fetchedAt": "2026-12-22T10:07:32.059Z"
       }
     },
     {
       "id": "zip",
-      "trending": 50.1,
+      "trending": 50.2,
       "growthMoM": 0,
       "rating": 8.6,
       "monthlyVisits": 0.8,
@@ -1198,12 +1198,12 @@
         "hnPoints": 74,
         "redditMentions": 0,
         "redditScore": 0,
-        "fetchedAt": "2026-12-21T10:29:08.897Z"
+        "fetchedAt": "2026-12-22T10:07:32.059Z"
       }
     },
     {
       "id": "coupa",
-      "trending": 57.2,
+      "trending": 57.1,
       "growthMoM": 0,
       "rating": 7.8,
       "monthlyVisits": 1.2,
@@ -1223,11 +1223,11 @@
       ],
       "liveSignals": {
         "hnMentions": 200,
-        "hnPoints": 51,
+        "hnPoints": 49,
         "redditMentions": 0,
         "redditScore": 0,
         "wikiViews30d": 0,
-        "fetchedAt": "2026-12-21T10:29:08.897Z"
+        "fetchedAt": "2026-12-22T10:07:32.059Z"
       }
     },
     {
@@ -1255,12 +1255,12 @@
         "hnPoints": 0,
         "redditMentions": 0,
         "redditScore": 0,
-        "fetchedAt": "2026-12-21T10:29:08.897Z"
+        "fetchedAt": "2026-12-22T10:07:32.059Z"
       }
     },
     {
       "id": "vendr",
-      "trending": 48.8,
+      "trending": 48.7,
       "growthMoM": 0,
       "rating": 7.9,
       "monthlyVisits": 0.7,
@@ -1283,7 +1283,7 @@
         "hnPoints": 10,
         "redditMentions": 0,
         "redditScore": 0,
-        "fetchedAt": "2026-12-21T10:29:08.897Z"
+        "fetchedAt": "2026-12-22T10:07:32.059Z"
       }
     },
     {
@@ -1312,7 +1312,7 @@
         "redditMentions": 0,
         "redditScore": 0,
         "wikiViews30d": 0,
-        "fetchedAt": "2026-12-21T10:29:08.897Z"
+        "fetchedAt": "2026-12-22T10:07:32.059Z"
       }
     },
     {
@@ -1340,7 +1340,7 @@
         "hnPoints": 0,
         "redditMentions": 0,
         "redditScore": 0,
-        "fetchedAt": "2026-12-21T10:29:08.897Z"
+        "fetchedAt": "2026-12-22T10:07:32.059Z"
       }
     },
     {
@@ -1368,12 +1368,12 @@
         "hnPoints": 0,
         "redditMentions": 0,
         "redditScore": 0,
-        "fetchedAt": "2026-12-21T10:29:08.897Z"
+        "fetchedAt": "2026-12-22T10:07:32.059Z"
       }
     },
     {
       "id": "intercom-fin",
-      "trending": 48.4,
+      "trending": 50,
       "growthMoM": 0,
       "rating": 8.4,
       "monthlyVisits": 12,
@@ -1392,17 +1392,17 @@
         76
       ],
       "liveSignals": {
-        "hnMentions": 3,
-        "hnPoints": 4,
+        "hnMentions": 5,
+        "hnPoints": 6,
         "redditMentions": 0,
         "redditScore": 0,
-        "wikiViews30d": 952,
-        "fetchedAt": "2026-12-21T10:29:08.897Z"
+        "wikiViews30d": 923,
+        "fetchedAt": "2026-12-22T10:07:32.059Z"
       }
     },
     {
       "id": "decagon",
-      "trending": 51.6,
+      "trending": 50,
       "growthMoM": 0,
       "rating": 8.3,
       "monthlyVisits": 0.3,
@@ -1421,11 +1421,11 @@
         84
       ],
       "liveSignals": {
-        "hnMentions": 8,
-        "hnPoints": 2,
+        "hnMentions": 5,
+        "hnPoints": 1,
         "redditMentions": 0,
         "redditScore": 0,
-        "fetchedAt": "2026-12-21T10:29:08.897Z"
+        "fetchedAt": "2026-12-22T10:07:32.059Z"
       }
     },
     {
@@ -1453,7 +1453,7 @@
         "hnPoints": 31,
         "redditMentions": 0,
         "redditScore": 0,
-        "fetchedAt": "2026-12-21T10:29:08.897Z"
+        "fetchedAt": "2026-12-22T10:07:32.059Z"
       }
     },
     {
@@ -1481,7 +1481,7 @@
         "hnPoints": 0,
         "redditMentions": 0,
         "redditScore": 0,
-        "fetchedAt": "2026-12-21T10:29:08.897Z"
+        "fetchedAt": "2026-12-22T10:07:32.059Z"
       }
     },
     {
@@ -1509,12 +1509,12 @@
         "hnPoints": 1,
         "redditMentions": 0,
         "redditScore": 0,
-        "fetchedAt": "2026-12-21T10:29:08.897Z"
+        "fetchedAt": "2026-12-22T10:07:32.059Z"
       }
     },
     {
       "id": "granola",
-      "trending": 50.2,
+      "trending": 50,
       "growthMoM": 0,
       "rating": 9,
       "monthlyVisits": 1.1,
@@ -1537,12 +1537,12 @@
         "hnPoints": 12,
         "redditMentions": 0,
         "redditScore": 0,
-        "fetchedAt": "2026-12-21T10:29:08.897Z"
+        "fetchedAt": "2026-12-22T10:07:32.059Z"
       }
     },
     {
       "id": "raycast-ai",
-      "trending": 50.7,
+      "trending": 52.2,
       "growthMoM": 0,
       "rating": 8.7,
       "monthlyVisits": 4.3,
@@ -1561,16 +1561,16 @@
         78
       ],
       "liveSignals": {
-        "hnMentions": 8,
-        "hnPoints": 3,
+        "hnMentions": 12,
+        "hnPoints": 5,
         "redditMentions": 0,
         "redditScore": 0,
-        "fetchedAt": "2026-12-21T10:29:08.897Z"
+        "fetchedAt": "2026-12-22T10:07:32.059Z"
       }
     },
     {
       "id": "fyxer",
-      "trending": 55.6,
+      "trending": 55,
       "growthMoM": 0,
       "rating": 8.1,
       "monthlyVisits": 0.4,
@@ -1593,12 +1593,12 @@
         "hnPoints": 7,
         "redditMentions": 0,
         "redditScore": 0,
-        "fetchedAt": "2026-12-21T10:29:08.897Z"
+        "fetchedAt": "2026-12-22T10:07:32.059Z"
       }
     },
     {
       "id": "reflect",
-      "trending": 43.5,
+      "trending": 42.7,
       "growthMoM": 0,
       "rating": 7.5,
       "monthlyVisits": 0.3,
@@ -1621,7 +1621,7 @@
         "hnPoints": 2,
         "redditMentions": 0,
         "redditScore": 0,
-        "fetchedAt": "2026-12-21T10:29:08.897Z"
+        "fetchedAt": "2026-12-22T10:07:32.059Z"
       }
     },
     {
@@ -1649,7 +1649,7 @@
         "hnPoints": 11,
         "redditMentions": 0,
         "redditScore": 0,
-        "fetchedAt": "2026-12-21T10:29:08.897Z"
+        "fetchedAt": "2026-12-22T10:07:32.059Z"
       }
     },
     {
@@ -1673,16 +1673,16 @@
         58
       ],
       "liveSignals": {
-        "hnMentions": 4,
+        "hnMentions": 6,
         "hnPoints": 2,
         "redditMentions": 0,
         "redditScore": 0,
-        "fetchedAt": "2026-12-21T10:29:08.897Z"
+        "fetchedAt": "2026-12-22T10:07:32.059Z"
       }
     },
     {
       "id": "moveworks",
-      "trending": 48,
+      "trending": 54.2,
       "growthMoM": 0,
       "rating": 8,
       "monthlyVisits": 0.4,
@@ -1705,12 +1705,12 @@
         "hnPoints": 2,
         "redditMentions": 0,
         "redditScore": 0,
-        "fetchedAt": "2026-12-21T10:29:08.897Z"
+        "fetchedAt": "2026-12-22T10:07:32.059Z"
       }
     },
     {
       "id": "metaview",
-      "trending": 58.4,
+      "trending": 51.1,
       "growthMoM": 0,
       "rating": 8.4,
       "monthlyVisits": 0.3,
@@ -1729,16 +1729,16 @@
         69
       ],
       "liveSignals": {
-        "hnMentions": 11,
-        "hnPoints": 3,
+        "hnMentions": 1,
+        "hnPoints": 1,
         "redditMentions": 0,
         "redditScore": 0,
-        "fetchedAt": "2026-12-21T10:29:08.897Z"
+        "fetchedAt": "2026-12-22T10:07:32.059Z"
       }
     },
     {
       "id": "paradox",
-      "trending": 43.7,
+      "trending": 44.7,
       "growthMoM": 0,
       "rating": 7.7,
       "monthlyVisits": 0.4,
@@ -1761,7 +1761,7 @@
         "hnPoints": 0,
         "redditMentions": 0,
         "redditScore": 0,
-        "fetchedAt": "2026-12-21T10:29:08.897Z"
+        "fetchedAt": "2026-12-22T10:07:32.059Z"
       }
     }
   ]
